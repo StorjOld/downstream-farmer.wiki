@@ -29,9 +29,42 @@ Downstream-farmer can be installed on Windows, OSX and Ubuntu:
 
 ### Ubuntu
 
-To install on Ubuntu, run the following commands to install dependencies and the farmer.
+1. Run the following commands to install dependencies and the farmer.
 
     $ sudo apt-get install python-dev libcrypto++-dev libgmp-dev git python-pip
     $ pip install --process-dependency-links downstream-farmer
 
-It is recommended to install `downstream-farmer` inside a virtual environment to prevent conflicts with your system's Python or packages.
+   *Note: It is recommended to install `downstream-farmer` inside a virtual environment to prevent conflicts with your system's Python or packages.*
+
+2. You will need to created a signed message in order to prove that you own the SJCX address you would like to farm with. To do this, open your favorite wallet software (e.g. Counterwallet, Electrum, and Multibit), and sign a message of your choice. For instance, on Counterwallet, perform the following steps:
+
+    1. In `Address Actions` click `Sign Message`.
+       ![step1](https://cloud.githubusercontent.com/assets/7453026/4974733/495ccdc4-6923-11e4-9707-aa4bfadc7a83.png)
+
+    2.  Type a message of your choice and click `Sign`.
+      ![step2](https://cloud.githubusercontent.com/assets/7453026/4974738/58874c2a-6923-11e4-89b4-dcd95ca7839c.png)
+
+    3. Using the terminal, move to a directory where you have write access and create a `data` folder and an `identities.json` file inside of it.
+
+        $ cd ~/Desktop
+        $ mkdir data
+        $ cd data
+        $ touch identities.json
+
+    4. Next, open 'identities.json' in a text editor (e.g. nano, Sublime Text, vim) and copy and paste your Address, the message you type,d and the created signature. Use the JSON format shown or you will not be able to connect:
+
+        {
+          "19qVgG8C6eXwKMMyvVegsi3xCsKyk3Z3jV": {
+            "message": "test message",
+            "signature": "HyzVUenXXo4pa+kgm1vS8PNJM83eIXFC5r0q86FGbqFcdla6rcw72/ciXiEPfjli3ENfwWuESHhv6K9esI0dl5I="
+          }
+        }
+
+    5. Save the file.  Now `data/identities.json` contains a signed message proving ownership of your SJCX address.
+
+3. Return to folder containing your `data` folder and run `downstream` to begin farming:
+
+    $ cd ~/Desktop
+    $ downstream
+
+
