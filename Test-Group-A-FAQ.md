@@ -14,7 +14,7 @@ Downstream-farmer can be installed on Windows, OSX and Ubuntu:
 
 4. You will need to created a signed message in order to prove that you own the SJCX address you would like to farm with. To do this, open your favorite wallet software (e.g. Counterwallet, Electrum, and Multibit), and sign a message of your choice. For instance, on Counterwallet, perform the following steps:
 
-    - test
+    a. test
 
 ### Ubuntu
 
