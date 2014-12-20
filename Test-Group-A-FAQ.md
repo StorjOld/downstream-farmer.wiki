@@ -31,8 +31,8 @@ Downstream-farmer can be installed on Windows, OSX and Ubuntu:
 
 1. Run the following commands to install dependencies and the farmer.
 
-    $ sudo apt-get install python-dev libcrypto++-dev libgmp-dev git python-pip
-    $ pip install --process-dependency-links downstream-farmer
+        $ sudo apt-get install python-dev libcrypto++-dev libgmp-dev git python-pip
+        $ pip install --process-dependency-links downstream-farmer
 
    *Note: It is recommended to install `downstream-farmer` inside a virtual environment to prevent conflicts with your system's Python or packages.*
 
