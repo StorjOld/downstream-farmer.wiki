@@ -4,7 +4,7 @@ This FAQ will be populated with questions (and associated answers/solutions/advi
 
 To participate in Group A testing, you will need to have been a Storj crowdsale participant, have access to the SJCX address you used during the crowdsale, and have [at least 10,000 SJCX](http://storj.io/earlyaccess.html#exchanges) associated with this address.
 
-Downstream-farmer can be installed on Windows, OSX and Ubuntu:
+Downstream-farmer can be installed on [Windows](https://github.com/Storj/downstream-farmer/wiki/Test-Group-A-FAQ#windows), [OSX](https://github.com/Storj/downstream-farmer/wiki/Test-Group-A-FAQ#osx) and [Ubuntu](https://github.com/Storj/downstream-farmer/wiki/Test-Group-A-FAQ#ubuntu):
 
 ### Windows
 
