@@ -46,25 +46,25 @@ Downstream-farmer can be installed on Windows, OSX and Ubuntu:
 
     3. Using the terminal, move to a directory where you have write access and create a `data` folder and an `identities.json` file inside of it.
 
-        $ cd ~/Desktop
-        $ mkdir data
-        $ cd data
-        $ touch identities.json
+            $ cd ~/Desktop
+            $ mkdir data
+            $ cd data
+            $ touch identities.json
 
     4. Next, open 'identities.json' in a text editor (e.g. nano, Sublime Text, vim) and copy and paste your Address, the message you type,d and the created signature. Use the JSON format shown or you will not be able to connect:
 
-        {
-          "19qVgG8C6eXwKMMyvVegsi3xCsKyk3Z3jV": {
-            "message": "test message",
-            "signature": "HyzVUenXXo4pa+kgm1vS8PNJM83eIXFC5r0q86FGbqFcdla6rcw72/ciXiEPfjli3ENfwWuESHhv6K9esI0dl5I="
-          }
-        }
+            {
+              "19qVgG8C6eXwKMMyvVegsi3xCsKyk3Z3jV": {
+                "message": "test message",
+                "signature": "HyzVUenXXo4pa+kgm1vS8PNJM83eIXFC5r0q86FGbqFcdla6rcw72/ciXiEPfjli3ENfwWuESHhv6K9esI0dl5I="
+              }
+            }
 
     5. Save the file.  Now `data/identities.json` contains a signed message proving ownership of your SJCX address.
 
 3. Return to folder containing your `data` folder and run `downstream` to begin farming:
 
-    $ cd ~/Desktop
-    $ downstream
+        $ cd ~/Desktop
+        $ downstream
 
 
