@@ -79,14 +79,14 @@ Downstream-farmer can be installed on Windows, OSX and Ubuntu:
     
         $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-To prevent any issues later, we recommend running `brew doctor` and following the recommendations (if possible).
+   To prevent any issues later, we recommend running `brew doctor` and following the recommendations (if possible).
 
-1. Then, run the following commands to add the Storj tap and install `downstream-farmer`.
+2. Then, run the following commands to add the Storj tap and install `downstream-farmer`.
     
         $ brew tap storj/storj
         $ brew install downstream-farmer
 
-2. You will need to created a signed message in order to prove that you own the SJCX address you would like to farm with. To do this, open your favorite wallet software (e.g. mainline Bitcoin client, Armory, Counterwallet, Electrum, and Multibit), and sign a message of your choice. For instance, on Counterwallet, perform the following steps:
+3. You will need to created a signed message in order to prove that you own the SJCX address you would like to farm with. To do this, open your favorite wallet software (e.g. mainline Bitcoin client, Armory, Counterwallet, Electrum, and Multibit), and sign a message of your choice. For instance, on Counterwallet, perform the following steps:
 
     1. In `Address Actions` click `Sign Message`.
        ![step1](https://cloud.githubusercontent.com/assets/7453026/4974733/495ccdc4-6923-11e4-9707-aa4bfadc7a83.png)
@@ -114,7 +114,7 @@ To prevent any issues later, we recommend running `brew doctor` and following th
 
     5. Save the file.  Now `data/identities.json` contains a signed message proving ownership of your SJCX address.
 
-3. Return to folder containing your `data` folder and run `downstream` to begin farming:
+4. Return to folder containing your `data` folder and run `downstream` to begin farming:
 
         $ cd ~/Desktop
         $ downstream
