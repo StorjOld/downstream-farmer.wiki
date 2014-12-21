@@ -33,6 +33,8 @@ Downstream-farmer can be installed on [Windows](https://github.com/Storj/downstr
 
 ### Ubuntu
 
+*Note: These installation instructions were tested on Ubuntu 14.04 and 14.10. Please ensure you have Python 2.7.6 or greater installed. Test with pip 1.5.4.*
+
 1. Run the following commands to install dependencies and the farmer.
 
         $ sudo apt-get update
