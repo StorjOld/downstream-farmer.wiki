@@ -38,7 +38,7 @@ Downstream-farmer can be installed on [Windows](https://github.com/Storj/downstr
 1. Run the following commands to install dependencies and the farmer.
 
         $ sudo apt-get update
-        $ sudo apt-get install python-dev libcrypto++-dev libgmp-dev git python-pip
+        $ sudo apt-get install python-dev libcrypto++-dev libgmp-dev git python-pip build-essential
         $ pip install --process-dependency-links downstream-farmer
 
    *Note: It is recommended to install `downstream-farmer` inside a virtual environment to prevent conflicts with your system's Python or packages.*
