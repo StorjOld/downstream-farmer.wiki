@@ -119,6 +119,6 @@ Downstream-farmer can be installed on [Windows](https://github.com/Storj/downstr
         $ cd ~/Desktop
         $ downstream
 
-# I'm getting an error that says 'New token requests must include posted signature providing ownership of farming address'. What's up with that?
+## I'm getting an error that says 'New token requests must include posted signature providing ownership of farming address'. What's up with that?
 
 Be sure to create an `identities.json` file as describe above for your OS. Also, be sure that you are running your farmer in the folder directly above the `data` folder. For example, If you have `~/Desktop/data/identities.json` then run `downstream` from `~/Desktop/`.
