@@ -87,7 +87,7 @@ Downstream-farmer can be installed on [Windows](https://github.com/Storj/downstr
         $ brew tap storj/storj
         $ brew install downstream-farmer
 
-3. You will need to created a signed message in order to prove that you own the SJCX address you would like to farm with. To do this, open your favorite wallet software (e.g. mainline Bitcoin client, Armory, Counterwallet, Electrum, and Multibit), and sign a message of your choice. For instance, on Counterwallet, perform the following steps:
+3. You will need to create a signed message in order to prove that you own the SJCX address you would like to farm with. To do this, open your favorite wallet software (e.g. mainline Bitcoin client, Armory, Counterwallet, Electrum, and Multibit), and sign a message of your choice. For instance, on Counterwallet, perform the following steps:
 
     1. In `Address Actions` click `Sign Message`.
        ![step1](https://cloud.githubusercontent.com/assets/7453026/4974733/495ccdc4-6923-11e4-9707-aa4bfadc7a83.png)
