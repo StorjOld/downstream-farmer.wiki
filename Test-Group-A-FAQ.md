@@ -52,17 +52,17 @@ Downstream-farmer can be installed on [Windows](https://github.com/Storj/downstr
             $ sudo apt-get install python-dev libcrypto++-dev libgmp-dev git python-pip build-essential
             $ sudo pip install virtualenv virtualenvwrapper
             $ wget https://github.com/Storj/downstream-farmer/archive/v0.1.4-alpha.tar.gz
-            $ export WORKON_HOME=`~/.virtualenvs`
-            $ mkdir $WORKON_HOME
+            $ mkdir ~/.virtualenvs
+            $ export WORKON_HOME="~/.virtualenvs"
             $ echo "export WORKON_HOME=$WORKON_HOME" >> ~/.bashrc
             $ echo "source /usr/local/bin/virtualenvwrapper.sh" >> ~/.bashrc
             $ echo "export PIP_VIRTUALENV_BASE=$WORKON_HOME" >> ~/.bashrc 
             $ source ~/.bashrc
             $ mkvirtualenv farmer
             $ tar xzvf v0.1.4-alpha.tar.gz
-            $ cd v0.1.4-alpha.tar.gz
+            $ cd downstream-farmer-0.1.4-alpha/
             $ python setup.py install
-            $ ln -s /home/<your_username>/.virtualenvs/farmer/bin/downstream /usr/local/bin/downstream
+            $ sudo ln -s /home/<your_username>/.virtualenvs/farmer/bin/downstream /usr/local/bin/downstream
             $ deactivate
 
 2. You will need to created a signed message in order to prove that you own the SJCX address you would like to farm with. To do this, open your favorite wallet software (e.g. mainline Bitcoin client, Armory, Counterwallet, Electrum, and Multibit), and sign a message of your choice. For instance, on Counterwallet, perform the following steps:
