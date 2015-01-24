@@ -29,10 +29,17 @@ Downstream-farmer can be installed on [Windows](https://github.com/Storj/downstr
 
     4. Save the file.  Now `data/identities.json` contains a signed message proving ownership of your SJCX address.
 
-5. You should now be able to run `downstream.exe` by either double clicking, or running it in a shell.
+5. Finally, run the following command in the uncompressed directory:
+
+        .\downstream.exe --size 100000000
+
+which should request 100MB of data from the live.driveshare.org cluster and then begin proving challenges. If you would like to contribute more hard drive space for the test, specify a larger size.
+
+Due to the nature of this test, the farmer will run out of challenges after 256 heartbeats, and will automatically request a new data chunk to fill the requested space. You will see this occur if you leave your farmer running for approximately 4 and a half hours.
+
+You can see the data chunks your farmer is hosting by browsing to the data/chunks directory.
 
 ### Ubuntu
-
 
 *Note: These installation instructions were tested on Ubuntu 14.04 and 14.10. Please ensure you have Python 2.7.6 and Pip 1.5.x or greater installed.*
 
@@ -93,10 +100,16 @@ Downstream-farmer can be installed on [Windows](https://github.com/Storj/downstr
 
     5. Save the file.  Now `data/identities.json` contains a signed message proving ownership of your SJCX address.
 
-3. Return to folder containing your `data` folder and run `downstream` to begin farming:
+3. Return to the folder containing your `data folder and run the following command in the uncompressed directory:
 
         $ cd ~/Desktop
-        $ downstream
+        $ downstream --size 100000000
+
+which should request 100MB of data from the live.driveshare.org cluster and then begin proving challenges. If you would like to contribute more hard drive space for the test, specify a larger size.
+
+Due to the nature of this test, the farmer will run out of challenges after 256 heartbeats, and will automatically request a new data chunk to fill the requested space. You will see this occur if you leave your farmer running for approximately 4 and a half hours.
+
+You can see the data chunks your farmer is hosting by browsing to the data/chunks directory.
 
 ### OSX
 
@@ -142,7 +155,13 @@ Downstream-farmer can be installed on [Windows](https://github.com/Storj/downstr
 4. Return to folder containing your `data` folder and run `downstream` to begin farming:
 
         $ cd ~/Desktop
-        $ downstream
+        $ downstream --size 100000000
+
+which should request 100MB of data from the live.driveshare.org cluster and then begin proving challenges. If you would like to contribute more hard drive space for the test, specify a larger size.
+
+Due to the nature of this test, the farmer will run out of challenges after 256 heartbeats, and will automatically request a new data chunk to fill the requested space. You will see this occur if you leave your farmer running for approximately 4 and a half hours.
+
+You can see the data chunks your farmer is hosting by browsing to the data/chunks directory.
 
 ## I'm getting an error that says 'New token requests must include posted signature providing ownership of farming address'. What's up with that?
 
