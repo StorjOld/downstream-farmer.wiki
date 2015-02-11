@@ -52,7 +52,7 @@ You can see the data chunks your farmer is hosting by browsing to the data/chunk
             $ sudo pip install downstream-farmer
 
        *Note: It is recommended to install `downstream-farmer` inside a virtual environment instead to prevent conflicts with your system's Python or packages. See the alternate source instructions below for guidance.*
-       *Note: `--process-dependency-links` should not be required for versions of `downstream-farmer` greater than v0.1.7.
+       *Note: `--process-dependency-links` should not be required for versions of `downstream-farmer` greater than v0.1.7.*
 
     2. From source:
 
