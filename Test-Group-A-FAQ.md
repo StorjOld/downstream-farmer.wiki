@@ -8,7 +8,7 @@ Downstream-farmer can be installed on [Windows](https://github.com/Storj/downstr
 
 ### Windows
 
-1. Download the latest release of downstream-farmer [here](https://github.com/Storj/downstream-farmer/releases/download/v0.1.5/win-downstream-0.1.5.zip).
+1. Download the latest release of downstream-farmer [here](https://github.com/Storj/downstream-farmer/releases).
 
 2. Unzip the file.
 
@@ -58,7 +58,7 @@ You can see the data chunks your farmer is hosting by browsing to the data/chunk
             $ sudo apt-get update
             $ sudo apt-get install python-dev libcrypto++-dev libgmp-dev git python-pip build-essential
             $ sudo pip install virtualenv virtualenvwrapper
-            $ wget https://github.com/Storj/downstream-farmer/archive/v0.1.5.tar.gz
+            $ wget https://github.com/Storj/downstream-farmer/archive/v0.x.x.tar.gz
             $ mkdir ~/.virtualenvs
             $ export WORKON_HOME="~/.virtualenvs"
             $ echo "export WORKON_HOME=$WORKON_HOME" >> ~/.bashrc
@@ -66,8 +66,8 @@ You can see the data chunks your farmer is hosting by browsing to the data/chunk
             $ echo "export PIP_VIRTUALENV_BASE=$WORKON_HOME" >> ~/.bashrc 
             $ source ~/.bashrc
             $ mkvirtualenv farmer
-            $ tar xzvf v0.1.5.tar.gz
-            $ cd downstream-farmer-0.1.5/
+            $ tar xzvf v0.x.x.tar.gz
+            $ cd downstream-farmer-0.x.x/
             $ python setup.py install
             $ sudo ln -s /home/<your_username>/.virtualenvs/farmer/bin/downstream /usr/local/bin/downstream
             $ deactivate
