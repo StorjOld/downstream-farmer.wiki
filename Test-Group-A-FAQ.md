@@ -8,7 +8,7 @@ Downstream-farmer can be installed on [Windows](https://github.com/Storj/downstr
 
 ### Windows
 
-1. Download the latest release of downstream-farmer [here](https://github.com/Storj/downstream-farmer/releases).
+1. Download the latest release of downstream-farmer [here](https://github.com/Storj/downstream-farmer/releases/tag/v0.1.5). Please only use v0.1.5, as the newer versions will not work with the current live cluster.
 
 2. Unzip the file.
 
@@ -31,9 +31,9 @@ Downstream-farmer can be installed on [Windows](https://github.com/Storj/downstr
 
 5. Finally, run the following command in the uncompressed directory:
 
-        .\downstream.exe --size 100000000
+        .\downstream.exe
 
-which should request 100MB of data from the live.driveshare.org cluster and then begin proving challenges. If you would like to contribute more hard drive space for the test, specify a larger size.
+which should request 100 bytes of data from the live.driveshare.org cluster and then begin proving challenges. The current setup can request more data, but we recommend you keep it at 100 bytes until the next release. 
 
 Due to the nature of this test, the farmer will run out of challenges after 256 heartbeats, and will automatically request a new data chunk to fill the requested space. You will see this occur if you leave your farmer running for approximately 4 and a half hours.
 
