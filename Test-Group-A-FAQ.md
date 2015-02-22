@@ -104,9 +104,9 @@ You can see the data chunks your farmer is hosting by browsing to the data/chunk
 3. Return to the folder containing your `data folder and run the following command in the uncompressed directory:
 
         $ cd ~/Desktop
-        $ downstream --size 100000000
+        $ downstream
 
-which should request 100MB of data from the live.driveshare.org cluster and then begin proving challenges. If you would like to contribute more hard drive space for the test, specify a larger size.
+which should request 100 bytes of data from the live.driveshare.org cluster and then begin proving challenges. If you would like to contribute more hard drive space for the test, specify a larger size.
 
 Due to the nature of this test, the farmer will run out of challenges after 256 heartbeats, and will automatically request a new data chunk to fill the requested space. You will see this occur if you leave your farmer running for approximately 4 and a half hours.
 
@@ -156,9 +156,9 @@ You can see the data chunks your farmer is hosting by browsing to the data/chunk
 4. Return to folder containing your `data` folder and run `downstream` to begin farming:
 
         $ cd ~/Desktop
-        $ downstream --size 100000000
+        $ downstream
 
-which should request 100MB of data from the live.driveshare.org cluster and then begin proving challenges. If you would like to contribute more hard drive space for the test, specify a larger size.
+which should request 100 bytes of data from the live.driveshare.org cluster and then begin proving challenges. If you would like to contribute more hard drive space for the test, specify a larger size.
 
 Due to the nature of this test, the farmer will run out of challenges after 256 heartbeats, and will automatically request a new data chunk to fill the requested space. You will see this occur if you leave your farmer running for approximately 4 and a half hours.
 
